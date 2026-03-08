@@ -11,7 +11,7 @@ Notes:
 
 More information on Hypervisorless virtio is available here: https://www.openampproject.org/news/hypervisorless-virtio-blog/
 
-# Prerequisites
+## Prerequisites
 
 ### Host tools:
 
@@ -39,7 +39,7 @@ Download ZCU102 BSP v2020.2 from https://www.xilinx.com/member/forms/download/xe
 
 Update the XLNX_COMMON_PACKAGE and XLNX_ZCU102_BSP paths in build.sh
 
-# Building hypervisorless virtio artifacts for ZCU102
+## Building hypervisorless virtio artifacts for ZCU102
 
 ```
 env HVL_WORKSPACE=/home/dan/workspaces/hvlws bash build.sh
