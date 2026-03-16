@@ -6,7 +6,7 @@ Hello World
 Overview
 ********
 
-A simple sample that can be used with any :ref:`supported board <boards>` and
+A simple sample that can be used with any :ref:`supported board <virtio_board_support>` and
 prints "Hello World" to the console.
 
 Building and Running
@@ -31,3 +31,13 @@ Sample Output
     Hello World! x86
 
 Exit QEMU by pressing :kbd:`CTRL+A` :kbd:`x`.
+
+
+.. _virtio_board_support:
+
+
+Supported Boards
+================
+
+* AMD `ZCU102 Evaluation Board <https://www.xilinx.com/products/boards-and-kits/ek-u1-zcu102-g.html#information>`_
+* `QEMU <https://www.qemu.org/>`_ ZCU102 Virtual Machine in the :ref:`Docker Images References<docker-images-label>`
